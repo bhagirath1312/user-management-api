@@ -1,0 +1,19 @@
+{
+  "name": "user-management-api",
+  "version": "1.0.0",
+  "description": "A simple user management API with CRUD operations, validation, and middleware.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "node",
+    "crud",
+    "users"
+  ],
+  "author": "",
+  "license": "MIT"
+}
